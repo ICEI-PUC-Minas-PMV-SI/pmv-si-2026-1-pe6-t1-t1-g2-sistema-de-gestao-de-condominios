@@ -1,6 +1,6 @@
 # 📊 Relatório de Contribuições do Projeto
 
-**Última atualização:** 23/11/2026 00:34
+**Última atualização:** 30/11/2026 00:35
 
 ---
 
@@ -20,7 +20,7 @@
 | Worst Javascript User  |        19 |        69 |   5260297 |      34872 |             13 |               3 |
 | YanGuimaraesMartins    |        22 |      1511 |       504 |         11 |             16 |               6 |
 | copilot-swe-agent[bot] |         1 |         0 |         0 |          0 |              0 |               0 |
-| github-actions[bot]    |       153 |      1240 |      1198 |          3 |            153 |               1 |
+| github-actions[bot]    |       154 |      1244 |      1202 |          3 |            154 |               1 |
 | github-classroom[bot]  |         1 |      2152 |         0 |         45 |              1 |              13 |
 | guigsmendonca          |        24 |       180 |       155 |         10 |             18 |               5 |
 | tuxego                 |         1 |   5263498 |         1 |      34971 |              0 |               0 |
@@ -28,7 +28,7 @@
 
 ## 📅 Contribuições Semanais (Todo o Semestre)
 
-**2026-11-16**: github-actions[bot]: 1
+**2026-11-16**: github-actions[bot]: 2
 
 **2026-11-02**: github-actions[bot]: 1
 
@@ -69,8 +69,6 @@
 **2026-06-22**: github-actions[bot]: 1
 
 **2026-06-15**: github-actions[bot]: 1
-
-**2026-06-08**: Bruno Alfeu: 2, Isaac Samuel: 5, github-actions[bot]: 7
 
 
 
